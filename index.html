@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Ovqat Menu — EVOS uslubida</title>
+    <title>Ovqat Menu</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -27,7 +27,7 @@
           <a href="#promo">Aksiya</a>
           <a href="#order">Buyurtma</a>
         </nav>
-        <button class="primary-btn">Hoziroq buyurtma</button>
+        <button class="primary-btn" type="button">Hoziroq buyurtma</button>
       </div>
     </header>
 
@@ -35,15 +35,15 @@
       <section class="hero">
         <div class="container hero-grid">
           <div>
-            <span class="badge">⚡ EVOS ruhidagi yangi dizayn</span>
+            <span class="badge">⚡ Yangi ko‘rinish, o‘sha sevimli menu</span>
             <h1>Burger, lavash va setlar — bir sahifada tez tanlang</h1>
             <p>
-              Interfeys yangilandi: yirik vizual kartalar, jonli ranglar va mobilga mos
-              qulay buyurtma jarayoni.
+              Saytingizdagi nomlar va uslub saqlandi, faqat ko‘rinish yanada toza,
+              zamonaviy va mobil qurilmalarga qulay qilindi.
             </p>
             <div class="hero-actions">
-              <button class="primary-btn">Menu ko‘rish</button>
-              <button class="ghost-btn">Eng mashhur setlar</button>
+              <button class="primary-btn" type="button">Menu ko‘rish</button>
+              <button class="ghost-btn" type="button">Eng mashhur setlar</button>
             </div>
             <div class="metrics">
               <div><strong>25 min</strong><span>o‘rtacha yetkazish</span></div>
@@ -51,10 +51,10 @@
               <div><strong>30+</strong><span>taom turi</span></div>
             </div>
           </div>
-          <div class="hero-card">
+          <article class="hero-card">
             <img
               src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=800&q=80"
-              alt="Burger"
+              alt="Big burger combo"
             />
             <div class="hero-card-body">
               <p class="tag">TOP</p>
@@ -62,10 +62,10 @@
               <p>Fries + ichimlik bilan</p>
               <div class="price-row">
                 <strong>45 000 so‘m</strong>
-                <button class="small-btn">Qo‘shish +</button>
+                <button class="small-btn" type="button">Qo‘shish +</button>
               </div>
             </div>
-          </div>
+          </article>
         </div>
       </section>
 
@@ -74,9 +74,20 @@
           <h2>Mashhur taomlar</h2>
           <a href="#">Barchasini ko‘rish →</a>
         </div>
+
+        <div class="chips" aria-label="Kategoriyalar">
+          <button class="chip active" type="button">Barchasi</button>
+          <button class="chip" type="button">Burger</button>
+          <button class="chip" type="button">Lavash</button>
+          <button class="chip" type="button">Ichimliklar</button>
+        </div>
+
         <div class="menu-grid">
           <article class="food-card">
-            <img src="https://images.unsplash.com/photo-1606755962773-d324e0a13086?auto=format&fit=crop&w=700&q=80" alt="Lavash" />
+            <img
+              src="https://images.unsplash.com/photo-1606755962773-d324e0a13086?auto=format&fit=crop&w=700&q=80"
+              alt="Lavash"
+            />
             <div>
               <h3>Tovuq Lavash</h3>
               <p>Sous, pomidor, yangi bodring</p>
@@ -84,7 +95,10 @@
             </div>
           </article>
           <article class="food-card">
-            <img src="https://images.unsplash.com/photo-1610614819513-58e34989848b?auto=format&fit=crop&w=700&q=80" alt="Pizza" />
+            <img
+              src="https://images.unsplash.com/photo-1610614819513-58e34989848b?auto=format&fit=crop&w=700&q=80"
+              alt="Pizza"
+            />
             <div>
               <h3>Pepperoni pizza</h3>
               <p>Qalin pishloq va maxsus sous</p>
@@ -92,7 +106,10 @@
             </div>
           </article>
           <article class="food-card">
-            <img src="https://images.unsplash.com/photo-1627308595229-7830a5c91f9f?auto=format&fit=crop&w=700&q=80" alt="Kartoshka fri" />
+            <img
+              src="https://images.unsplash.com/photo-1627308595229-7830a5c91f9f?auto=format&fit=crop&w=700&q=80"
+              alt="Kartoshka fri"
+            />
             <div>
               <h3>Kartoshka fri XL</h3>
               <p>Crispy, issiq va sous bilan</p>
@@ -106,7 +123,7 @@
         <div class="container promo-inner">
           <h2>🎁 2 ta burger olsangiz — cola bepul</h2>
           <p>Faqat bugun online buyurtmalar uchun amal qiladi.</p>
-          <button class="ghost-btn light">Aksiyani faollashtirish</button>
+          <button class="ghost-btn light" type="button">Aksiyani faollashtirish</button>
         </div>
       </section>
 
@@ -115,8 +132,8 @@
         <form class="order-form">
           <input type="text" placeholder="Ismingiz" required />
           <input type="tel" placeholder="Telefon raqam" required />
-          <select>
-            <option>Filialni tanlang</option>
+          <select required>
+            <option value="">Filialni tanlang</option>
             <option>Yunusobod</option>
             <option>Chilonzor</option>
             <option>Sergeli</option>
